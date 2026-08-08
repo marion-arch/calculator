@@ -1,0 +1,11 @@
+body{
+    margin:20px;
+}
+.light-theme{
+    background-color:whitesmoke;
+    color:grey;
+}
+.dark-theme{
+    background-color:black;
+    color:grey;
+}
